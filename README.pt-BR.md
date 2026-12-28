@@ -1,12 +1,12 @@
-# URIA/DGE — Uso Racional de Inteligência Artificial + Document Governance Engine
+# RUAI/DGE — Rational Use of Artificial Intelligence + Document Governance Engine
 
 > **Versão 1.0.0 · 28/12/2026 · Autor: Daniel Mota Ferreira Silva · https://danielmotaferreira.com.br**
 >
 > English version: [README.md](README.md)
 
-O URIA/DGE é um **método** aberto para pessoas e empresas que usam mais de um assistente de IA — e querem que cada tarefa vá para o assistente certo, no menor custo que ainda entrega qualidade, com registro escrito do que foi decidido, produzido e aprovado.
+O RUAI/DGE — RUAI (Rational Use of Artificial Intelligence — Uso Racional de Inteligência Artificial) + DGE (Document Governance Engine) — é um **método** aberto para pessoas e empresas que usam mais de um assistente de IA — e querem que cada tarefa vá para o assistente certo, no menor custo que ainda entrega qualidade, com registro escrito do que foi decidido, produzido e aprovado.
 
-Ele **não é um software**. Não há nada para instalar e não existe uma central automática ligando as IAs. O URIA/DGE é um conjunto de princípios, protocolos e modelos prontos para copiar, que você aplica dentro das ferramentas de IA que já usa (por exemplo ChatGPT, Claude, Gemini, Copilot ou similares — todos intercambiáveis). A comunicação entre assistentes acontece por **handoff estruturado** (passagem de bastão com manifesto), uma **pasta ou repositório compartilhado** que funciona como central de registros, e um **registro de decisões**. Um humano sempre aprova qualquer ação externa: publicar, gastar, enviar ou alterar acessos.
+Ele **não é um software**. Não há nada para instalar e não existe uma central automática ligando as IAs. O RUAI/DGE é um conjunto de princípios, protocolos e modelos prontos para copiar, que você aplica dentro das ferramentas de IA que já usa (por exemplo ChatGPT, Claude, Gemini, Copilot ou similares — todos intercambiáveis). A comunicação entre assistentes acontece por **handoff estruturado** (passagem de bastão com manifesto), uma **pasta ou repositório compartilhado** que funciona como central de registros, e um **registro de decisões**. Um humano sempre aprova qualquer ação externa: publicar, gastar, enviar ou alterar acessos.
 
 ## O problema
 
@@ -19,11 +19,11 @@ Usar vários assistentes de IA sem método gera desperdício previsível:
 - Nenhum registro de decisões, versões ou aprovações: ninguém consegue auditar o que aconteceu.
 - Cotas e créditos esgotados no meio de um lote porque ninguém conferiu o saldo nem aprovou uma amostra antes.
 
-## O que o URIA/DGE faz
+## O que o RUAI/DGE faz
 
 Duas metades complementares:
 
-- **URIA (Uso Racional de Inteligência Artificial)** — triagem e roteamento de tarefas: classificar a tarefa, escolher o assistente/modelo/modo mais econômico que dá conta dela, escrever um prompt pronto para colar com critério de aceite e definir o que volta.
+- **RUAI** — triagem e roteamento de tarefas: classificar a tarefa, escolher o assistente/modelo/modo mais econômico que dá conta dela, escrever um prompt pronto para colar com critério de aceite e definir o que volta.
 - **DGE (Document Governance Engine)** — a camada de registro: classificação, nomenclatura, versões, estados (candidato → validado → homologado), registro de decisões, manifestos de handoff e conferência de integridade, para cada entrega ser rastreável.
 
 A regra de ouro: **não gastar modelo caro em tarefa barata; não gastar assistente operador conectado em trabalho de lote; não gastar contexto longo sem arquivo ou resumo.**
@@ -41,7 +41,7 @@ Você **não** precisa de plano pago para começar. Veja [docs/contas-e-ferramen
 
 ```text
                          ┌─────────────────────────────┐
-   Nova tarefa ────────► │ 1. TRIAGEM (URIA)           │
+   Nova tarefa ────────► │ 1. TRIAGEM (RUAI)           │
                          │    Classificar: nível N0–N4,│
                          │    faixa de autonomia A0–A4 │
                          └──────────────┬──────────────┘
@@ -105,7 +105,7 @@ Dois caminhos. O simples leva um minuto; o completo transforma o método em regr
 3. **Cole este prompt** como sua mensagem:
 
 ```text
-Acabei de anexar o pacote URIA/DGE (Uso Racional de Inteligência Artificial + Document Governance Engine). Leia o pacote e atue como meu coordenador URIA/DGE nesta conversa.
+Acabei de anexar o pacote RUAI/DGE (Rational Use of Artificial Intelligence — Uso Racional de Inteligência Artificial + Document Governance Engine). Leia o pacote e atue como meu coordenador RUAI/DGE nesta conversa.
 
 Comece me fazendo no máximo 3 perguntas: (1) quais IAs e planos eu tenho, (2) qual é meu projeto ou primeira tarefa, (3) onde quero guardar os registros. Depois proponha minha tabela de roteamento inicial e entregue o primeiro cartão de roteamento no formato do método: IA indicada, modelo/modo mais econômico, configurações, custo esperado, prompt pronto para colar, arquivos a anexar, critério de aceite e o que trazer de volta.
 
@@ -198,7 +198,7 @@ Trabalha sozinho? Você é os cinco papéis — o método continua ajudando, por
 - Isto é um **método com modelos e protocolos**, não software, não uma central automática e não garantia de economia. A economia depende das suas tarefas, planos e disciplina.
 - **Limites, nomes de modelos, modos e preços dos provedores mudam.** Confirme sempre as regras atuais nas páginas oficiais de ajuda de cada provedor ou na tela da sua conta antes de rotear trabalho relevante. Este pacote evita de propósito fixar nomes de modelos e números de cota.
 - Assistentes podem ignorar instruções. O teste de ativação e a regra da amostra antes do lote existem por isso.
-- O URIA/DGE não substitui as políticas de segurança, jurídicas ou de conformidade da sua organização. Em conflito, vale a regra mais restritiva até o Product Owner decidir.
+- O RUAI/DGE não substitui as políticas de segurança, jurídicas ou de conformidade da sua organização. Em conflito, vale a regra mais restritiva até o Product Owner decidir.
 
 ## Licença
 
@@ -207,13 +207,13 @@ Aberto para pessoas físicas e empresas, inclusive uso comercial, com atribuiç�
 - **Documentação** (READMEs, `docs/`, `examples/`): [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE-CC-BY-4.0.md) — copie, adapte e use comercialmente, creditando Daniel Mota Ferreira Silva.
 - **Modelos/templates** (`templates/`): [Licença MIT](LICENSE-MIT.md) — use, copie, modifique e incorpore em produtos comerciais e processos da sua empresa, mantendo o aviso de copyright.
 
-Resumo e escopo: [LICENSE](LICENSE). Nenhum direito de marca é concedido; versões modificadas não devem ser apresentadas como o URIA/DGE oficial.
+Resumo e escopo: [LICENSE](LICENSE). Nenhum direito de marca é concedido; versões modificadas não devem ser apresentadas como o RUAI/DGE oficial.
 
 ## Autor e citação
 
 Criado por **Daniel Mota Ferreira Silva** — https://danielmotaferreira.com.br
 
-Se você usar o URIA/DGE no seu trabalho, uma citação é bem-vinda; veja [CITATION.cff](CITATION.cff).
+Se você usar o RUAI/DGE no seu trabalho, uma citação é bem-vinda; veja [CITATION.cff](CITATION.cff).
 
 ## Versão
 

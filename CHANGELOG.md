@@ -8,6 +8,14 @@ for new templates/sections, patch for corrections.
 
 First public package, prepared for author approval before publication.
 
+### Brand update — 2026-12-28 (same version)
+
+- Public brand unified in English in every language: **RUAI/DGE** —
+  RUAI (Rational Use of Artificial Intelligence) + DGE (Document Governance
+  Engine). Portuguese texts now present RUAI with its English expansion and
+  Portuguese translation on first mention, then use RUAI only. File names in
+  Portuguese are unchanged.
+
 ### Documentation improvement — 2026-12-28 (same version)
 
 - Beginner-first entry point: READMEs and quickstart guides now open with a
