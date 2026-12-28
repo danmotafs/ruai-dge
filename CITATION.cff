@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use RUAI/DGE in your work, please cite it as below."
+title: "RUAI/DGE — Rational Use of Artificial Intelligence + Document Governance Engine"
+version: 1.0.0
+date-released: 2026-12-28
+authors:
+  - family-names: "Mota Ferreira Silva"
+    given-names: "Daniel"
+url: "https://danielmotaferreira.com.br"
+abstract: "An open method for rational multi-assistant AI use: task triage and routing to the most economical assistant/model/mode, structured handoffs, autonomy bands, deliverable status discipline, and a decision/quota record layer. Method, protocols, and templates — not software."
+keywords:
+  - artificial intelligence
+  - AI governance
+  - task routing
+  - document governance
+  - human approval
+  - quota management

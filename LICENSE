@@ -1,0 +1,29 @@
+RUAI/DGE — Rational Use of Artificial Intelligence + Document Governance Engine
+Copyright (c) 2026 Daniel Mota Ferreira Silva
+
+This package is dual-licensed, by type of material:
+
+1. DOCUMENTATION — Creative Commons Attribution 4.0 International (CC BY 4.0)
+   Applies to: README.md, README.pt-BR.md, CHANGELOG.md, CITATION.cff,
+   everything under docs/, and everything under examples/.
+   You may copy, redistribute, adapt, and use this material for any purpose,
+   including commercially, provided you give appropriate credit to
+   Daniel Mota Ferreira Silva, provide a link to the license, and indicate
+   if changes were made.
+   Full terms: LICENSE-CC-BY-4.0.md
+   License deed: https://creativecommons.org/licenses/by/4.0/
+   Legal code:   https://creativecommons.org/licenses/by/4.0/legalcode
+
+2. TEMPLATES — MIT License
+   Applies to: everything under templates/ (permanent instructions,
+   activation messages, routing card, handoff manifest, decision log,
+   project charter, quota ledger).
+   You may use, copy, modify, merge, publish, distribute, sublicense, and
+   sell copies of the templates, including inside commercial products and
+   company processes, provided the copyright notice and permission notice
+   are included in all copies or substantial portions.
+   Full terms: LICENSE-MIT.md
+
+No trademark rights are granted. Modified versions must not be presented as
+the official RUAI/DGE. Attribution suggestion: "Based on RUAI/DGE by
+Daniel Mota Ferreira Silva — https://danielmotaferreira.com.br"
