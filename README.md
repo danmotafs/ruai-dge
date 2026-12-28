@@ -94,7 +94,31 @@ There is no automatic integration between assistants. The human (or a designated
 9. **Privacy by default.** Never put credentials, tokens, or sensitive personal data in prompts, handoffs, or shared folders.
 10. **Evidence before narrative.** Separate facts, estimates, and recommendations. Do not invent metrics, testimonials, or results.
 
-## Start in 15 minutes
+## Start here
+
+Two paths. The simple one takes a minute; the full one makes the method a standing rule.
+
+### Simple path (1 minute, no setup)
+
+1. **Download the ZIP** (from the website or this repository).
+2. **Attach the ZIP** to a conversation in the AI assistant you already use.
+3. **Paste this prompt** as your message:
+
+```text
+I just attached the RUAI/DGE package (Rational Use of Artificial Intelligence + Document Governance Engine). Read it and act as my RUAI/DGE coordinator in this conversation.
+
+Start by asking me at most 3 questions: (1) which AI assistants and plans I have, (2) my project or first task, (3) where I want to keep records. Then propose my initial routing table and deliver the first task routing card in the method's format: assistant, most economical model/mode, settings, expected cost, ready-to-paste prompt, files to attach, acceptance criteria, and what to bring back.
+
+Rules: separate facts, estimates, and recommendations; never invent metrics, balances, or prices; never ask me for credentials or sensitive data; and never publish, spend, or send anything without my explicit approval.
+```
+
+The assistant reads the package, takes the coordinator role, and guides you from there. A fuller version of this prompt is in [templates/start-here-prompt.en.md](templates/start-here-prompt.en.md).
+
+Honest limit: the attachment works for that conversation. It does not guarantee the assistant will apply the method in later chats — that is what the full path is for.
+
+### Full path (recommended for continuous use and teams)
+
+About 15 minutes, once per assistant:
 
 1. **Download this package** (ZIP from the website, or clone the repository) and unzip it. Nothing to install.
 2. **Pick your assistants.** One is enough to start; two or three is where routing pays off. See [docs/accounts-and-tools.md](docs/accounts-and-tools.md) for what is required, optional, and unnecessary.
@@ -106,7 +130,7 @@ There is no automatic integration between assistants. The human (or a designated
 
 Full walkthrough: [docs/quickstart.md](docs/quickstart.md).
 
-> Attaching or pasting the document alone does not guarantee the assistant will apply it in later chats. The three layers — permanent instruction + attached reference + activation message — are what turn reading material into a standing rule.
+> The three layers — permanent instruction + attached reference + activation message — are what turn reading material into a standing rule of the project. The simple path gets you started today; the full path is what makes it stick.
 
 ## What to download
 
@@ -134,6 +158,8 @@ ruai-dge-public/
 │   ├── governance.md          · governanca.md
 │   └── routing.md             · roteamento.md
 ├── templates/
+│   ├── start-here-prompt.en.md
+│   ├── prompt-comecar-aqui.pt-BR.md
 │   ├── permanent-instruction.en.md
 │   ├── instrucao-permanente.pt-BR.md
 │   ├── activation-message.en.md

@@ -94,7 +94,31 @@ Não há integração automática entre assistentes. O humano (ou um assistente 
 9. **Privacidade por padrão.** Nunca coloque credenciais, tokens ou dados pessoais sensíveis em prompts, handoffs ou pastas compartilhadas.
 10. **Evidência antes da narrativa.** Separe fatos, estimativas e recomendações. Não invente métricas, depoimentos ou resultados.
 
-## Comece em 15 minutos
+## Comece aqui
+
+Dois caminhos. O simples leva um minuto; o completo transforma o método em regra permanente.
+
+### Caminho simples (1 minuto, sem configuração)
+
+1. **Baixe o ZIP** (no site ou neste repositório).
+2. **Anexe o ZIP** em uma conversa da IA que você já usa.
+3. **Cole este prompt** como sua mensagem:
+
+```text
+Acabei de anexar o pacote URIA/DGE (Uso Racional de Inteligência Artificial + Document Governance Engine). Leia o pacote e atue como meu coordenador URIA/DGE nesta conversa.
+
+Comece me fazendo no máximo 3 perguntas: (1) quais IAs e planos eu tenho, (2) qual é meu projeto ou primeira tarefa, (3) onde quero guardar os registros. Depois proponha minha tabela de roteamento inicial e entregue o primeiro cartão de roteamento no formato do método: IA indicada, modelo/modo mais econômico, configurações, custo esperado, prompt pronto para colar, arquivos a anexar, critério de aceite e o que trazer de volta.
+
+Regras: separe fatos, estimativas e recomendações; nunca invente métricas, saldos ou preços; nunca me peça credenciais nem dados sensíveis; e nunca publique, gaste ou envie nada sem minha aprovação explícita.
+```
+
+A IA lê o pacote, assume o papel de coordenadora e guia você a partir daí. Uma versão mais completa deste prompt está em [templates/prompt-comecar-aqui.pt-BR.md](templates/prompt-comecar-aqui.pt-BR.md).
+
+Limite honesto: o anexo vale para aquela conversa. Ele não garante que a IA aplique o método em conversas futuras — para isso serve o caminho completo.
+
+### Caminho completo (recomendado para uso contínuo e equipes)
+
+Cerca de 15 minutos, uma vez por assistente:
 
 1. **Baixe este pacote** (ZIP no site ou clone do repositório) e descompacte. Nada para instalar.
 2. **Escolha seus assistentes.** Um basta para começar; dois ou três é onde o roteamento compensa. Veja [docs/contas-e-ferramentas.md](docs/contas-e-ferramentas.md) para o que é obrigatório, opcional e desnecessário.
@@ -106,7 +130,7 @@ Não há integração automática entre assistentes. O humano (ou um assistente 
 
 Passo a passo completo: [docs/guia-rapido.md](docs/guia-rapido.md).
 
-> Anexar ou colar o documento sozinho não garante que o assistente o aplique em conversas futuras. As três camadas — instrução permanente + referência anexada + mensagem de ativação — são o que transforma material de leitura em regra permanente.
+> As três camadas — instrução permanente + referência anexada + mensagem de ativação — são o que transforma material de leitura em regra permanente do projeto. O caminho simples faz você começar hoje; o completo é o que faz o método ficar.
 
 ## O que baixar
 
@@ -134,6 +158,8 @@ ruai-dge-public/
 │   ├── governance.md          · governanca.md
 │   └── routing.md             · roteamento.md
 ├── templates/
+│   ├── start-here-prompt.en.md
+│   ├── prompt-comecar-aqui.pt-BR.md
 │   ├── permanent-instruction.en.md
 │   ├── instrucao-permanente.pt-BR.md
 │   ├── activation-message.en.md

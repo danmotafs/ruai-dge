@@ -8,6 +8,21 @@ for new templates/sections, patch for corrections.
 
 First public package, prepared for author approval before publication.
 
+### Documentation improvement — 2026-12-28 (same version)
+
+- Beginner-first entry point: READMEs and quickstart guides now open with a
+  1-minute simple path — download the ZIP, attach it to a conversation in the
+  AI assistant you already use, and paste the ready prompt printed in the
+  README. The assistant reads the package, takes the coordinator role, asks at
+  most 3 questions, proposes the initial routing table, and delivers the first
+  routing card.
+- New templates: `templates/start-here-prompt.en.md` and
+  `templates/prompt-comecar-aqui.pt-BR.md` (full version of the prompt).
+- The previous setup is now presented as the full path, recommended for
+  continuous use and teams, with the honest limit stated up front: the
+  attachment works for that conversation; the permanent instruction is what
+  makes the method a standing project rule.
+
 ### Added
 
 - README in English and complete Portuguese version (README.pt-BR.md).
