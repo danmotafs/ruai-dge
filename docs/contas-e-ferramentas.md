@@ -2,7 +2,7 @@
 
 > English: [accounts-and-tools.md](accounts-and-tools.md) · Voltar ao [README.pt-BR](../README.pt-BR.md)
 
-O URIA/DGE é um método, não uma plataforma. Você traz as contas de IA; o pacote traz as regras. Esta página separa o que é **obrigatório**, **opcional** e **desnecessário**, para você não criar contas nem comprar assinaturas de que não precisa.
+O RUAI/DGE — RUAI (Rational Use of Artificial Intelligence — Uso Racional de Inteligência Artificial) + DGE (Document Governance Engine) — é um método, não uma plataforma. Você traz as contas de IA; o pacote traz as regras. Esta página separa o que é **obrigatório**, **opcional** e **desnecessário**, para você não criar contas nem comprar assinaturas de que não precisa.
 
 > Planos, limites, nomes de modelos e preços dos provedores mudam. Confirme sempre as condições atuais nas páginas oficiais de cada provedor antes de criar contas ou assinar. Este documento não cita preços nem números de cota de propósito.
 
@@ -56,7 +56,7 @@ Custo para começar: **zero a uma assinatura**, decidido pelo uso medido.
 - Contas de assistentes por papel (coordenador, operador, executor técnico, revisor), com o Product Owner humano detendo aprovações e orçamento.
 - Central de registros compartilhada com controle de acesso (drive compartilhado com permissões, wiki ou repositório Git). Um destino oficial, nomeado na carta do projeto.
 - Faixas de autonomia A0–A4 e disciplina de estados (CANDIDATO / VALIDADO / HOMOLOGADO) aplicadas no registro de decisões — veja [governanca.md](governanca.md).
-- Políticas da empresa (segurança, privacidade, compras) continuam valendo; o URIA/DGE opera dentro delas, nunca acima.
+- Políticas da empresa (segurança, privacidade, compras) continuam valendo; o RUAI/DGE opera dentro delas, nunca acima.
 
 Custo para começar: contas e armazenamento existentes; assinaturas são decisão de compra do Product Owner, informada pelo livro de cotas.
 

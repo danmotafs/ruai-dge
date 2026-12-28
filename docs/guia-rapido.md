@@ -1,8 +1,8 @@
-# Guia rápido — URIA/DGE em uma sentada
+# Guia rápido — RUAI/DGE em uma sentada
 
 > English: [quickstart.md](quickstart.md) · Voltar ao [README.pt-BR](../README.pt-BR.md)
 
-Objetivo: ao fim deste guia, pelo menos um assistente de IA estará roteando tarefas pelas regras do URIA/DGE, e você terá um lugar onde os registros se acumulam. São dois caminhos: o simples leva um minuto e não exige configuração; o completo (15 a 30 minutos) transforma o método em regra permanente.
+Objetivo: ao fim deste guia, pelo menos um assistente de IA estará roteando tarefas pelas regras do RUAI/DGE, e você terá um lugar onde os registros se acumulam. RUAI significa Rational Use of Artificial Intelligence (Uso Racional de Inteligência Artificial); DGE, Document Governance Engine. São dois caminhos: o simples leva um minuto e não exige configuração; o completo (15 a 30 minutos) transforma o método em regra permanente.
 
 ## Caminho simples — 1 minuto, um passo
 
@@ -18,7 +18,7 @@ Limite honesto: o anexo vale para aquela conversa. Ele não garante que a IA apl
 
 ### Passo 0 — Baixe o pacote
 
-Baixe o ZIP no site (ou clone o repositório) e descompacte em um lugar que você encontre depois, por exemplo `Documentos/uria-dge/`. Não há nada para instalar nem executar.
+Baixe o ZIP no site (ou clone o repositório) e descompacte em um lugar que você encontre depois, por exemplo `Documentos/ruai-dge/`. Não há nada para instalar nem executar.
 
 ### Passo 1 — Escolha seus assistentes
 
@@ -28,7 +28,7 @@ Comece com o que você já tem. O método funciona com um assistente e compensa 
 - **Dois ou três assistentes:** o roteamento fica real — rascunho em lote na rota de texto mais barata, código/documentos longos no assistente preparado para isso, operações conectadas naquele que detém suas contas.
 - **Mais de três:** só adicione um novo assistente quando uma classe recorrente de tarefa estiver mal atendida pelo conjunto atual. Cada assistente extra é outra cota, outro contexto, outro lugar onde registros se espalham.
 
-Exemplos de assistentes intercambiáveis: ChatGPT, Claude, Gemini, Copilot e ferramentas similares. O URIA/DGE não depende de nenhum deles. Quais contas criar (e quais não criar) está em [contas-e-ferramentas.md](contas-e-ferramentas.md).
+Exemplos de assistentes intercambiáveis: ChatGPT, Claude, Gemini, Copilot e ferramentas similares. O RUAI/DGE não depende de nenhum deles. Quais contas criar (e quais não criar) está em [contas-e-ferramentas.md](contas-e-ferramentas.md).
 
 ### Passo 2 — Crie um projeto por projeto, em cada assistente
 

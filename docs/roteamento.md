@@ -2,7 +2,7 @@
 
 > English: [routing.md](routing.md) · Voltar ao [README.pt-BR](../README.pt-BR.md)
 
-Roteamento é o núcleo do URIA: antes de executar, decidir **onde** a tarefa pertence, com **qual capacidade**, a **qual custo esperado** e **como o aceite será julgado**. Anexe este documento como referência do projeto em cada assistente (veja [guia-rapido.md](guia-rapido.md)).
+Roteamento é o núcleo do RUAI (Rational Use of Artificial Intelligence — Uso Racional de Inteligência Artificial): antes de executar, decidir **onde** a tarefa pertence, com **qual capacidade**, a **qual custo esperado** e **como o aceite será julgado**. Anexe este documento como referência do projeto em cada assistente (veja [guia-rapido.md](guia-rapido.md)).
 
 ## Procedimento de roteamento
 
