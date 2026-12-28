@@ -6,7 +6,7 @@ corrija a instrução permanente se a resposta estiver errada e teste com uma
 tarefa pequena.
 -->
 
-Ative o URIA/DGE neste projeto.
+Ative o RUAI/DGE neste projeto. RUAI significa Rational Use of Artificial Intelligence (Uso Racional de Inteligência Artificial); DGE, Document Governance Engine.
 
 Contexto: uso estes assistentes — [Assistente A: força], [Assistente B: força], [Assistente C: força]. A central de registros é [pasta/repositório]. Eu sou o Product Owner humano: detenho escopo, orçamento, aceite final e toda autorização externa.
 
