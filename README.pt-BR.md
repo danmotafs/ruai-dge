@@ -112,7 +112,7 @@ Comece me fazendo no máximo 3 perguntas: (1) quais IAs e planos eu tenho, (2) q
 Regras: separe fatos, estimativas e recomendações; nunca invente métricas, saldos ou preços; nunca me peça credenciais nem dados sensíveis; e nunca publique, gaste ou envie nada sem minha aprovação explícita.
 ```
 
-A IA lê o pacote, assume o papel de coordenadora e guia você a partir daí. Uma versão mais completa deste prompt está em [templates/prompt-comecar-aqui.pt-BR.md](templates/prompt-comecar-aqui.pt-BR.md).
+A IA lê o pacote, assume o papel de coordenadora e guia você a partir daí. Uma versão mais completa deste prompt está em [templates/prompt-comecar-aqui.pt-BR.md](templates/prompt-comecar-aqui.pt-BR.md) e como arquivo de texto limpo, pronto para baixar separado: [templates/prompt-comecar-aqui.txt](templates/prompt-comecar-aqui.txt) (também anexado separadamente na release v1.0.0).
 
 Limite honesto: o anexo vale para aquela conversa. Ele não garante que a IA aplique o método em conversas futuras — para isso serve o caminho completo.
 
@@ -158,8 +158,8 @@ ruai-dge-public/
 │   ├── governance.md          · governanca.md
 │   └── routing.md             · roteamento.md
 ├── templates/
-│   ├── start-here-prompt.en.md
-│   ├── prompt-comecar-aqui.pt-BR.md
+│   ├── start-here-prompt.en.md · start-here-prompt.txt
+│   ├── prompt-comecar-aqui.pt-BR.md · prompt-comecar-aqui.txt
 │   ├── permanent-instruction.en.md
 │   ├── instrucao-permanente.pt-BR.md
 │   ├── activation-message.en.md

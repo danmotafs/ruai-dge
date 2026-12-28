@@ -112,7 +112,7 @@ Start by asking me at most 3 questions: (1) which AI assistants and plans I have
 Rules: separate facts, estimates, and recommendations; never invent metrics, balances, or prices; never ask me for credentials or sensitive data; and never publish, spend, or send anything without my explicit approval.
 ```
 
-The assistant reads the package, takes the coordinator role, and guides you from there. A fuller version of this prompt is in [templates/start-here-prompt.en.md](templates/start-here-prompt.en.md).
+The assistant reads the package, takes the coordinator role, and guides you from there. A fuller version of this prompt is in [templates/start-here-prompt.en.md](templates/start-here-prompt.en.md), and as a clean text file ready to download on its own: [templates/start-here-prompt.txt](templates/start-here-prompt.txt) (also attached separately to the v1.0.0 release).
 
 Honest limit: the attachment works for that conversation. It does not guarantee the assistant will apply the method in later chats — that is what the full path is for.
 
@@ -158,8 +158,8 @@ ruai-dge-public/
 │   ├── governance.md          · governanca.md
 │   └── routing.md             · roteamento.md
 ├── templates/
-│   ├── start-here-prompt.en.md
-│   ├── prompt-comecar-aqui.pt-BR.md
+│   ├── start-here-prompt.en.md · start-here-prompt.txt
+│   ├── prompt-comecar-aqui.pt-BR.md · prompt-comecar-aqui.txt
 │   ├── permanent-instruction.en.md
 │   ├── instrucao-permanente.pt-BR.md
 │   ├── activation-message.en.md

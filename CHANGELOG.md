@@ -17,7 +17,10 @@ First public package, prepared for author approval before publication.
   most 3 questions, proposes the initial routing table, and delivers the first
   routing card.
 - New templates: `templates/start-here-prompt.en.md` and
-  `templates/prompt-comecar-aqui.pt-BR.md` (full version of the prompt).
+  `templates/prompt-comecar-aqui.pt-BR.md` (full version of the prompt),
+  plus clean text versions `templates/start-here-prompt.txt` and
+  `templates/prompt-comecar-aqui.txt`, also attached separately to the
+  v1.0.0 release for direct download.
 - The previous setup is now presented as the full path, recommended for
   continuous use and teams, with the honest limit stated up front: the
   attachment works for that conversation; the permanent instruction is what
