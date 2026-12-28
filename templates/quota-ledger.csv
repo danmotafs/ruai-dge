@@ -1,0 +1,3 @@
+date,task_id,project,assistant,model_mode,criticality,autonomy_band,quota_unit,quota_before,quota_after,quota_used,additional_money,currency,receipt_ref,status,notes
+2026-12-28,EXAMPLE-001,example-project,Assistant A,fast mode,N1,A1,percent of weekly limit,40,42,2,0,,,CANDIDATE,"Example row — delete before use. Quota values come from the provider usage screen, never guessed."
+2026-12-28,EXAMPLE-002,example-project,Assistant B,standard mode,N2,A1,credits,,,,0,,,VALIDATED,"Example row — delete before use. Empty quota fields mean not measured, never zero."
