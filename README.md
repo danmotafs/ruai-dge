@@ -1,6 +1,6 @@
 # RUAI/DGE — Rational Use of Artificial Intelligence + Document Governance Engine
 
-> **Version 1.0.0 (candidate for public release) · 2026-12-28 · Author: Daniel Mota Ferreira Silva · https://danielmotaferreira.com.br**
+> **Version 1.0.0 · 2026-12-28 · Author: Daniel Mota Ferreira Silva · https://danielmotaferreira.com.br**
 >
 > Portuguese version: [README.pt-BR.md](README.pt-BR.md)
 
@@ -185,4 +185,4 @@ If you use RUAI/DGE in your work, a citation is appreciated; see [CITATION.cff](
 
 ## Version
 
-v1.0.0 candidate, 2026-12-28. Changes are recorded in [CHANGELOG.md](CHANGELOG.md).
+v1.0.0, 2026-12-28. Changes are recorded in [CHANGELOG.md](CHANGELOG.md).

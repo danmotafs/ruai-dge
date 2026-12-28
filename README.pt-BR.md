@@ -1,6 +1,6 @@
 # URIA/DGE — Uso Racional de Inteligência Artificial + Document Governance Engine
 
-> **Versão 1.0.0 (candidata a publicação) · 28/12/2026 · Autor: Daniel Mota Ferreira Silva · https://danielmotaferreira.com.br**
+> **Versão 1.0.0 · 28/12/2026 · Autor: Daniel Mota Ferreira Silva · https://danielmotaferreira.com.br**
 >
 > English version: [README.md](README.md)
 
@@ -191,4 +191,4 @@ Se você usar o URIA/DGE no seu trabalho, uma citação é bem-vinda; veja [CITA
 
 ## Versão
 
-v1.0.0 candidata, 28/12/2026. Mudanças registradas em [CHANGELOG.md](CHANGELOG.md).
+v1.0.0, 28/12/2026. Mudanças registradas em [CHANGELOG.md](CHANGELOG.md).

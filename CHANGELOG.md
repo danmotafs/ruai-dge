@@ -4,7 +4,7 @@ All notable changes to RUAI/DGE are recorded here. Versions follow semantic
 versioning for the method package: major for breaking protocol changes, minor
 for new templates/sections, patch for corrections.
 
-## [1.0.0] — 2026-12-28 (candidate for public release)
+## [1.0.0] — 2026-12-28
 
 First public package, prepared for author approval before publication.
 
